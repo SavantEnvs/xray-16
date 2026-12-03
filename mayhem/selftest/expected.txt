@@ -1,0 +1,25 @@
+ini.sections 2
+ini.speed 2.50
+ini.name stalker
+ini.count 42
+ini.pos 1.0 2.5 -3.0
+ini.flag 1
+ini.has_pos_in_base 0
+xml.ok 1
+xml.x 7
+xml.y 1.50
+xml.text tex
+xml.items 3
+chunk.0 id=3 len=6
+chunk.1 id=9 len=4
+chunk.9 c0ffee
+lzhuf.size 45
+lzhuf.match 1
+net.tag c0
+net.size 200
+net.match 1
+mtl.version 1
+mtl.id 7 name materials\earth
+mtl.phys 0.75 0.25 0.125
+senv.load 1 cave room=0.0 size=4.5 env=9
+pp.keys 2 len=2.0 at2=3.00
