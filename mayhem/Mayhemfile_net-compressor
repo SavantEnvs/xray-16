@@ -1,0 +1,9 @@
+project: savantenvs/xray-16
+target: net-compressor
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/net-compressor/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_net_compressor
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/xray-16
+target: cdb
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cdb/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cdb
+    libfuzzer: true
+    timeout: 10

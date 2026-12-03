@@ -1,0 +1,9 @@
+project: savantenvs/xray-16
+target: lzhuf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lzhuf/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_lzhuf
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/xray-16
+target: archive
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/archive/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_archive
+    libfuzzer: true
+    timeout: 10
